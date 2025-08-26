@@ -1,0 +1,11 @@
+# ملفات البيئة الافتراضية
+venv/
+.env
+
+# ملفات نظام التشغيل
+.DS_Store
+Thumbs.db
+
+# ملفات IDE
+.idea/
+.vscode/
